@@ -18,7 +18,7 @@ Only items with at least 20 reviews are used, and each item's reviews are split 
 
 | Dataset | Source | Items used | Reviews used (train / test) | Weighted loss, first → last epoch | Item bias range |
 |---|---|---|---|---|---|
-| [Subscription Boxes](notebooks/01_subscription_boxes.ipynb) | Amazon Reviews 2023 | 112 | 13,657 (10,875 / 2,782) | 1.84 → 1.33 | ≈ −0.6 … +0.85 |
+| [Subscription Boxes](notebooks/01_subscription_boxes.ipynb) | Amazon Reviews 2023 | 112 | 13,657 (10,875 / 2,782) | 1.84 → 1.33 | ≈ −0.6 … +0.5 |
 | [Gift Cards](notebooks/02_gift_cards.ipynb) | Amazon Reviews 2023 | 402 | 148,576 (118,700 / 29,876) | 1.56 → 1.26 | ≈ −0.75 … +1.0 |
 | [Yelp](notebooks/03_yelp.ipynb) | Yelp Open Dataset, first 100k reviews | 1,187 businesses | 61,681 (48,880 / 12,801) | 1.68 → 1.16 | ≈ −1.1 … +1.05 |
 
